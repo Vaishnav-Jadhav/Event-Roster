@@ -4,8 +4,6 @@ export function Footer() {
   return (
     <footer className="bg-white border-t border-gray-200 py-10 px-4 md:px-16">
       <div className="max-w-7xl mx-auto grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 text-sm text-gray-600">
-        
-        {/* Start Planning */}
         <div>
           <h3 className="font-semibold text-gray-800 mb-3">Start Planning</h3>
           <ul className="space-y-2">
@@ -16,8 +14,6 @@ export function Footer() {
             <li className="hover:text-[#7b2cbf] cursor-pointer">Destination Wedding</li>
           </ul>
         </div>
-
-        {/* Wedding Ideas */}
         <div>
           <h3 className="font-semibold text-gray-800 mb-3">Wedding Ideas</h3>
           <ul className="space-y-2">
@@ -27,8 +23,6 @@ export function Footer() {
             <li className="hover:text-[#7b2cbf] cursor-pointer">Submit Wedding</li>
           </ul>
         </div>
-
-        {/* Photo Gallery */}
         <div>
           <h3 className="font-semibold text-gray-800 mb-3">Photo Gallery</h3>
           <ul className="space-y-2">
@@ -43,8 +37,6 @@ export function Footer() {
             <li className="hover:text-[#7b2cbf] cursor-pointer">Mehendi Designs</li>
           </ul>
         </div>
-
-        {/* Home */}
         <div>
           <h3 className="font-semibold text-gray-800 mb-3">Home</h3>
           <ul className="space-y-2">
@@ -57,8 +49,6 @@ export function Footer() {
             <li className="hover:text-[#7b2cbf] cursor-pointer">Cancellation Policy</li>
           </ul>
         </div>
-
-        {/* Wedding Invitation Maker */}
         <div>
           <h3 className="font-semibold text-gray-800 mb-3">Wedding Invitation Maker</h3>
           <ul className="space-y-2">
