@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body::selection{
+    background-color: #7b2cbf;
+    color: white;
+}
